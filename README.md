@@ -12,3 +12,8 @@
 - Visual Studio Code.
 - Codeblocks.
 - CLion.
+
+# Links
+- Codeforces: https://codeforces.com/
+- CSES Problem set: https://cses.fi/problemset/
+- CPC_UAEH Judge: https://cpcjudge.com/
